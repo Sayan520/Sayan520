@@ -4,17 +4,17 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Sayan+Ghosh!;" />
 </h1>
 
-<h2 align="center">A Passionate Software Developer From India</h2>
+<h2 align="center">A Passionate AI Engineer From India</h2>
 
 <br/>
 
 <div align="center">
  
- 🔭 I’m currently working on a **Data Engineering Project**
+ 🔭 I’m currently working on a *CDP Project in INT. Global**
  
- 🌱 I’m currently learning **Databricks using PySpark, Power BI, Angular**
+ 🌱 I’m currently using **AWS Bedrock**
 
-💬 Ask me about **Data analysis, ETL Tools, ... or anything [here](https://www.instagram.com/mr_saayaann)**
+💬 Ask me about **AI related work ... or anything [here](https://www.instagram.com/mr_saayaann)**
 
 ⚡ Fun fact - **When I'm not coding, you can usually find me trying to perfect the art of the perfect cup of chai - a true caffeine connoisseur with a passion for coding!**
  </div>
