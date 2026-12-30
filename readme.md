@@ -1,87 +1,119 @@
-<h3 align="right"> <img src="https://komarev.com/ghpvc/?username=sayan520&label=Profile%20views&color=0e75b6&style=flat" alt="sayan520" /> </h3>
+
+<h3 align="right">
+  <img src="https://komarev.com/ghpvc/?username=sayan520&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</h3>
 
 <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Sayan+Ghosh!;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Sayan+Ghosh!;+AI+Engineer+%7C+GenAI+Developer" />
 </h1>
 
-<h2 align="center">A Passionate AI Engineer From India</h2>
+<h2 align="center">AI Engineer | Generative AI | Agentic AI</h2>
+
+<p align="center">
+  Building intelligent AI applications, LLM-powered solutions, and scalable backend systems.
+</p>
 
 <br/>
 
 <div align="center">
- 
- 🔭 I’m currently working on a *CDP Project in INT. Global**
- 
- 🌱 I’m currently using **AWS Bedrock**
 
-💬 Ask me about **AI related work ... or anything [here](https://www.instagram.com/mr_saayaann)**
+🔭 Currently working on a <b>Customer Data Platform (CDP) Project at INT. Global</b>
 
-⚡ Fun fact - **When I'm not coding, you can usually find me trying to perfect the art of the perfect cup of chai - a true caffeine connoisseur with a passion for coding!**
- </div>
+🌱 Exploring and building AI solutions using <b>AWS Bedrock, LangChain & LangGraph</b>
 
- 
+🤖 Interested in <b>Generative AI, Agentic AI, LLM Applications & AI Automation</b>
+
+💻 Experienced in building AI-powered backend applications using <b>Python & Flask</b>
+
+💬 Ask me about <b>AI Engineering, LLMs, RAG, LangChain, LangGraph & Flask</b>
+
+📫 Connect with me: <a href="https://www.instagram.com/mr_saayaann">Instagram</a>
+
+⚡ Fun fact: When I'm not building AI solutions, I'm probably perfecting my cup of chai ☕ 
+
+</div>
+
+<br/>
+
 <div align="center">
-  <a href="https://www.instagram.com/mr_saayaann?igsh=MTRlN2V2dnNxaTM3ag==" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo" />
+  <a href="https://www.instagram.com/mr_saayaann" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="40" />
   </a>
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ghoshsayan5205@gmail.com&su=Subject&body=MessageBody" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="gmail logo" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="40" />
   </a>
   <a href="https://www.linkedin.com/in/sayaan-ghosh" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="40" />
   </a>
   <a href="https://www.facebook.com/people/Sayan-Ghosh/100033685911864/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="facebook logo" />
+    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&style=for-the-badge" height="40" />
   </a>
 </div>
 
- <hr/>
- 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+<hr/>
+
+<h2 align="center">🧠 AI Engineering Tech Stack</h2>
+
 <br/>
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
-    <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=python" alt="Python" width="60" height="60"/>
-    </a>
-    <a href="https://angular.dev/overview" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=angular" alt="Angular" width="60" height="60"/>
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=html" alt="HTML" width="60" height="60"/>
-    </a>
-    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=css" alt="CSS" width="60" height="60"/>
-    </a>
-    <a href="https://visualstudio.microsoft.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" width="60" height="60"/>
-    </a>
-    <a href="https://github.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="60" height="60"/>
-    </a>
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=git" alt="Git" width="60" height="60"/>
-    </a>
-    <a href="https://www.php.net/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="60" height="60"/>
-    </a>
-    <a href="https://www.javascript.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=javascript" alt="JavaScript" width="60" height="60"/>
-    </a>
-    <a href="https://azure.microsoft.com/en-in/products/data-factory" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=azure" alt="Azure" width="60" height="60"/>
-    </a>
-    <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=postman" alt="Postman" width="60" height="60"/>
-    </a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="60" height="60"/>
-    </a>
-    <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-        <img src="https://skillicons.dev/icons?i=flask" alt="Flask" width="60" height="60"/>
-    </a>
-</div>
-<br/>
-<hr/>    
+
+<h3 align="center">Generative AI & Agentic AI</h3>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LLM%20Applications-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-FF6F00?style=for-the-badge" />
 </div>
 
-![snake gif](https://github.com/Sayan520/Sayan520/blob/output/github-contribution-grid-snake.svg)
+<h3 align="center">Backend & Programming</h3>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,fastapi" />
+</div>
+
+<h3 align="center">Database & Development Tools</h3>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,neo4j,git,github,postman,vscode" />
+</div>
+
+<h3 align="center">Cloud & Infrastructure</h3>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker" />
+</div>
+
+<hr/>
+
+<h2 align="center">🚀 What I Build</h2>
+
+<div align="center">
+
+| Area | Focus |
+|---|---|
+| Generative AI | LLM-powered applications & AI solutions |
+| Agentic AI | Multi-agent workflows & intelligent orchestration |
+| AI Frameworks | LangChain & LangGraph |
+| Cloud AI | AWS Bedrock & managed foundation models |
+| Backend Engineering | Python, Flask & REST APIs |
+| AI Integration | Connecting LLMs with databases, APIs & business systems |
+
+</div>
+
+<hr/>
+
+<h2 align="center">📊 GitHub Contributions</h2>
+
+<p align="center">
+  <img src="https://github.com/Sayan520/Sayan520/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
+
+<hr/>
+
+<h2 align="center">🤝 Let's Connect & Build Intelligent Solutions!</h2>
+
+<p align="center">
+  Always excited to explore Generative AI, Agentic AI, and innovative AI engineering solutions.
+</p>
